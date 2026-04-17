@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-socketio
+docker
+python-dotenv
+pydantic
+langgraph
+langchain
+langchain-community
+langchain-core
